@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "memelab",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-09-15",
+  "pages_build_output_dir": "./dist",
+  "compatibility_flags": ["nodejs_compat"],
+  
+  // D1 Database для хранения данных MemeLab
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "memelab-production",
+      "database_id": "placeholder-will-be-replaced-after-creation"
+    }
+  ]
+}
